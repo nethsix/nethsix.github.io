@@ -1,0 +1,13 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "kid": "khor-key",
+      "use": "sig",
+      "alg": "RS256",
+      "n": "0YZJ-xj0TLAkZU6D-mJ-53Cn1lMscvpnqJ2t7ytE08cRqFVG_piuYCJ6X0AWYqayuIQxTPtiPioSUPaaPES3PgYeGV8yYyMukERZlron24kIyKjxoqgidm9ilJUXZKcFw-d6UCSFkgGkWnbXy3SOf9JTOXLyq8rb0nEp4kV_onURBw9QP4_EkKH7LMf3RwISSBfc28GFelv_ZQI6x5pKAgG6lXA8HK4pZ42BaWpJ8uPyjfHIrK9EFp_lTcDjpoKT0rGGS9GxTmmE8ysNyVcYVLm53-iK9EFboDylnY5QtGqdJHqwHBHzrFqGj5bcdhW1j5F7he6P764eCcZiQze4Uw",
+      "e": "AQAB"
+    }
+  ]
+}
+
